@@ -9,7 +9,7 @@ Home
 프로젝트 실행을 위한 런치 파일 연결 관계 및 실행 흐름 설명
 	•	⚙️ [설정 파일 및 파라미터 문서화](https://github.com/jack0682/linetracking/wiki/설정-파일-및-파라미터-문서화)
 주요 YAML/파라미터 정의와 시스템 동작 방식
-	•	🖥️ [시뮬레이션 환경 문서](https://github.com/jack0682/linetracking/wiki/Home/%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-%ED%99%98%EA%B2%BD-%EB%AC%B8%EC%84%9C)
+	•	🖥️ [시뮬레이션 환경 문서](https://github.com/jack0682/linetracking/wiki/시뮬레이션-환경-문서)
 Gazebo/ROS2 기반 시뮬레이션 실행 방법 및 테스트 환경
 	•	📦 [패키지 구조 및 의존성 문서화](https://github.com/jack0682/linetracking/wiki/Home/%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0-%EB%B0%8F-%EC%9D%98%EC%A1%B4%EC%84%B1-%EB%AC%B8%EC%84%9C%ED%99%94)
 워크스페이스 구조, 패키지별 역할, 의존성 관리
