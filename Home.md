@@ -13,7 +13,7 @@ Home
 Gazebo/ROS2 기반 시뮬레이션 실행 방법 및 테스트 환경
 	•	📦 [패키지 구조 및 의존성 문서화](https://github.com/jack0682/linetracking/wiki/패키지-구조-및-의존성-문서화)
 워크스페이스 구조, 패키지별 역할, 의존성 관리
-	•	🔌 [하드웨어 인터페이스 및 드라이버 문서](https://github.com/jack0682/linetracking/wiki/Home/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4-%EB%B0%8F-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EB%AC%B8%EC%84%9C)
+	•	🔌 [하드웨어 인터페이스 및 드라이버 문서](https://github.com/jack0682/linetracking/wiki/하드웨어-인터페이스-및-드라이버-문서)
 실제 로봇/센서/드라이버와의 연결 및 설정
 
 ⸻
