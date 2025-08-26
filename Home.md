@@ -5,7 +5,7 @@ Home
 여기서는 실행 환경, 설정 파일, 시뮬레이션, 패키지 구조, 하드웨어 인터페이스 등을 종합적으로 다룹니다.
 
 📖 문서 목차
-	•	🚀 [Launch File 연결 구조 문서화](https://github.com/jack0682/linetracking/wiki/Home/Launch-File-%EC%97%B0%EA%B2%B0-%EA%B5%AC%EC%A1%B0-%EB%AC%B8%EC%84%9C%ED%99%94)
+	•	🚀 [Launch File 연결 구조 문서화](https://github.com/jack0682/linetracking/wiki/Launch-File-연결-구조-문서화)
 프로젝트 실행을 위한 런치 파일 연결 관계 및 실행 흐름 설명
 	•	⚙️ [설정 파일 및 파라미터 문서화](https://github.com/jack0682/linetracking/wiki/Home/%EC%84%A4%EC%A0%95-%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%ED%8C%8C%EB%9D%BC%EB%AF%B8%ED%84%B0-%EB%AC%B8%EC%84%9C%ED%99%94)
 주요 YAML/파라미터 정의와 시스템 동작 방식
